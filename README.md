@@ -5,9 +5,7 @@ Parametric OpenSCAD model for Bambu MakerWorld / MakerLab and desktop OpenSCAD.
 ## Contents
 
 - `Popcorn_Ceiling_Panel_MakerWorld_V2.scad` - fully editable model with grouped OpenSCAD Customizer controls
-- `frame_100mm.stl` - 100 x 100 mm nominal ceiling cutout; magnet configuration
-- `cover_100mm_smooth.stl` - matching smooth cover
-- `cover_75mm_fine.stl` - fine-texture example for a 75 x 75 mm nominal cutout (NOT a match for the 100 mm frame)
+- The editable `.scad` source is tracked in this repository. Sample STL exports are distributed separately in the V2 ZIP kit and are not currently committed here. Generate matching frame, cover and locator STLs directly from the source as described below.
 
 ## How to customize
 
@@ -42,5 +40,5 @@ A decorative *non-rated* access panel. Not a listed electrical enclosure or a su
 
 ## GitHub suggestion
 
-Repository: `parametric-popcorn-ceiling-access-panel`
+Repository: `Ellis1717/acesss-panel-paramterizer`
 Description: `OpenSCAD/MakerWorld customizer for 3D-printable ceiling access panels with adjustable sizes, popcorn textures, and removable covers.`
